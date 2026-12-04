@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:23:25.674Z",
+  "updatedAt": "2026-12-04T08:45:24.175Z",
   "source": {
     "market": "Yahoo Finance chart API"
   },
@@ -18,31 +18,31 @@
     "quotes": [
       {
         "symbol": "SPY",
-        "price": 735.325,
+        "price": 739.18,
         "previousClose": 716.7,
-        "changePct": 2.5987163387749406,
+        "changePct": 3.13659829775358,
         "currency": "USD",
-        "marketTime": "2026-12-03T15:23:24.000Z",
+        "marketTime": "2026-12-03T21:00:00.000Z",
         "weight": 0.5625
       },
       {
         "symbol": "QQQ",
-        "price": 667.61,
+        "price": 672.16,
         "previousClose": 633.93,
-        "changePct": 5.312889435742127,
+        "changePct": 6.03063429716215,
         "currency": "USD",
-        "marketTime": "2026-12-03T15:23:23.000Z",
+        "marketTime": "2026-12-03T21:00:00.000Z",
         "weight": 0.4375
       }
     ],
-    "compositeChangePct": 3.7861670686980844,
+    "compositeChangePct": 4.402739047494829,
     "mood": "risk-on",
     "spark": [
       100,
       100.836,
       102.107,
       101.84,
-      101.658
+      102.261
     ],
     "source": "Yahoo Finance chart API"
   }
